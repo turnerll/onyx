@@ -38,7 +38,7 @@ langchain-text-splitters==0.3.8
 langchainhub==0.1.21
 langgraph==0.2.72
 langgraph-checkpoint==2.0.13
-langgraph-sdk==0.1.44
+langgraph-sdk==0.3.15
 lazy_imports==1.0.1
 litellm==1.76.2 
 lxml==5.3.0
